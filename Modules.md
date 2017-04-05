@@ -2,7 +2,7 @@ Modules are used to add new features to the editor without messing with the core
 
 ## Contents:
 - [Syntax Highlighting](#syntax-highlighting)
-- Git
+- [Git](#git)
 
 ### Syntax Highlighting
 Syntax highlighting was the first module. It was adapted from the existing kilo syntax highlighting by separating it out of the core editor and into an easily augment-able system where users can add their own language highlighting easily.
@@ -35,3 +35,7 @@ For reference on how to construct a syntax highlighting module see [the C/C++ im
 Then just `#include "mylang/mylang.h"` in the `syntax.h` file and add the name of your language struct to the `highlight_db` array.
 
 To change the colour of the highlighting, look at the `editor_syntax_to_colour` function in `bric.c`.
+
+
+## Git
+Git integration is planned for the future.
