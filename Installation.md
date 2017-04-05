@@ -1,4 +1,3 @@
-# Installation
 You don't need any libraries other than the standard C library and make tools.
 
 ```
