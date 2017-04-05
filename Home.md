@@ -1,5 +1,5 @@
-# Welcome to the Bric wiki!
-Bric is a text editor based on kilo.
+# Welcome to the bric wiki!
+bric is a text editor based on kilo.
 
 ### Usage:
 If you have performed a `make install` then just `bric <filename>`. It can be a new or existing filename. `Ctrl-Q` to quit, `Ctrl-S` to save, `Ctrl-F` to find. Navigate with the arrow keys (a better movement system will be implemented in the future).
