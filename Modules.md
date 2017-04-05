@@ -29,4 +29,4 @@ And `flags` is for string and number highlighting.
 To add syntax highlighting for a new language please create a folder in the `modules/syntax/` directory with the name of the language and in their place a header file of the same name e.g. `modules/syntax/mylang/mylang.h`.
 All language header files need to `#include "../editor_syntax.h"` so they can use the structure to contain all of the individual highlighting parts (keywords, extensions etc.).
 
-For reference on how to construct a syntax highlighting module see [the C/C++ implementation](github.com/shnupta/bric/blob/master/modules/syntax/ccpp/ccpp.h) 
+For reference on how to construct a syntax highlighting module see [the C/C++ implementation](https://github.com/shnupta/bric/blob/master/modules/syntax/ccpp/ccpp.h) 
