@@ -33,3 +33,5 @@ The two available colours are chosen either by `"keyword"` or `"keyword|"`. The 
 For reference on how to construct a syntax highlighting module see [the C/C++ implementation](https://github.com/shnupta/bric/blob/master/modules/syntax/ccpp/ccpp.h) 
 
 Then just `#include "mylang/mylang.h"` in the `syntax.h` file and add the name of your language struct to the `highlight_db` array.
+
+To change the colour of the highlighting, look at the `editor_syntax_to_colour` function in `bric.c`.
